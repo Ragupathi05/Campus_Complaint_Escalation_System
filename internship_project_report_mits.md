@@ -1171,19 +1171,19 @@ The contribution above is the solo contribution recorded in the company report. 
 
 ### APPENDIX 2: WEEK-WISE WORK RECORD
 
-Table A2.1 presents the week-wise record of the project work over eight weeks. It starts with orientation and requirements, then covers the backend, database design, API implementation, frontend UI, escalation scheduler, testing, validation, deployment discussion, and documentation. Each row names the report sections that describe the work.
+Table A2.1 presents the week-wise record of the project work over eight weeks. It covers orientation, requirements, backend and database design, API implementation, frontend UI, escalation scheduler, testing, validation, and documentation. Each row references the corresponding report sections.
 
 Table A2.1: Week-wise project report
 | Week | Activity summary | Report source |
 | :---: | :--- | :--- |
-| **Week 1** | Orientation and problem definition. Studied legacy campus maintenance challenges at MITS, user personas, and project scope. | Sections 1.1–1.4; 3.1–3.3 |
-| **Week 2** | Requirements engineering and full-stack system specification. Defined hardware, software, and 3NF relational database schema. | Chapters 4–5; Tables 4.1, 4.2 |
-| **Week 3** | Backend initialization and data persistence. Configured Spring Boot 3.2.4, JPA entities, and relational repository mappings. | Sections 5.1–5.2; 6.3 |
-| **Week 4** | Stateless security and REST API implementation. Built custom JWT filter, BCrypt password hashing, and role authorization. | Sections 2.1; 5.1; 6.3 |
-| **Week 5** | Frontend architecture and reactive UI setup. Initialized React 18 with Vite, Tailwind CSS, AuthContext, and responsive dashboards. | Sections 2.1; 4.2; 6.4 |
-| **Week 6** | 5-Step grievance lodging wizard and location mapping. Built cascading location picker tree, duplicate detector, and workstation. | Sections 5.2; 6.3; 6.4 |
-| **Week 7** | Autonomous SLA escalation engine and audit trails. Implemented @Scheduled cron scheduler and dual photo proof lightboxes. | Sections 6.2; 6.3; 6.4 |
-| **Week 8** | Testing, system validation, and project documentation. Executed JUnit 5 and Vite build tests, assembled report, and code audit. | Chapters 7–8; Tables 7.1, 7.2 |
+| **Week 1** | Orientation and requirements. Studied legacy campus maintenance at MITS, user personas, and project scope. | Sections 1.1–1.4; 3.1–3.3 |
+| **Week 2** | System analysis and data modeling. Defined hardware/software stack and 3NF relational database schema. | Chapters 4–5; Tables 4.1, 4.2 |
+| **Week 3** | Backend initialization. Configured Spring Boot 3.2.4, JPA entities, and relational repository mappings. | Sections 5.1–5.2; 6.3 |
+| **Week 4** | Security and REST APIs. Built stateless JWT authentication filter, BCrypt hashing, and role-based access. | Sections 2.1; 5.1; 6.3 |
+| **Week 5** | Frontend architecture. Initialized React 18 with Vite, Tailwind CSS, AuthContext, and role dashboards. | Sections 2.1; 4.2; 6.4 |
+| **Week 6** | Complaint filing wizard. Built 4-tier cascading location picker, duplicate alert, and workstation UI. | Sections 5.2; 6.3; 6.4 |
+| **Week 7** | SLA escalation engine. Implemented @Scheduled cron background polling and dual photo proof audit trails. | Sections 6.2; 6.3; 6.4 |
+| **Week 8** | Testing and validation. Conducted JUnit 5 and Vite build tests, assembled final report, and code audit. | Chapters 7–8; Tables 7.1, 7.2 |
 
 ---
 <div style="page-break-after: always;"></div>
