@@ -193,8 +193,10 @@ Campus infrastructure maintenance in academic institutions like Madanapalle Inst
 | | 8.2 Future Scope | 41 |
 | | **REFERENCES** | **42** |
 | | **APPENDICES** | **43** |
-| | Appendix A: Week-Wise Working Process | 43 |
-| | Appendix B: Picture Proofs During Internship Period | 45 |
+| | Appendix 1: Individual Contribution | 43 |
+| | Appendix 2: Week-Wise Work Record | 44 |
+| | Appendix 3: Internship Photo Evidence | 45 |
+| | Appendix 4: Stipend Evidence | 48 |
 
 ---
 <div style="page-break-after: always;"></div>
@@ -212,6 +214,8 @@ Campus infrastructure maintenance in academic institutions like Madanapalle Inst
 | Table 6.1 | Standard Service Level Agreement (SLA) Resolution Benchmarks | 27 |
 | Table 7.1 | Comprehensive Test Case Suite & Execution Outcomes | 38 |
 | Table 7.2 | Verification and System Validation Metrics | 39 |
+| Table A1.1 | Individual contribution | 43 |
+| Table A2.1 | Week-wise project report | 44 |
 
 ---
 <div style="page-break-after: always;"></div>
@@ -1139,99 +1143,129 @@ While CampusCare delivers an exhaustive facility management suite, planned futur
 11. Keith, M. and Schincariol, M. (2013), *Pro JPA 2: Mastering the Java Persistence API*, 2nd edn, Apress, New York.
 12. Walls, C. (2022), *Spring in Action*, 6th edn, Manning Publications, Shelter Island, NY.
 13. Banks, A. and Porcello, E. (2020), *Learning React: Modern Patterns for Developing React Applications*, 2nd edn, O'Reilly Media, Sebastopol, CA.
+14. Martin, R. C. (2017), *Clean Architecture: A Craftsman's Guide to Software Structure and Design*, Prentice Hall, Boston, MA.
+15. Resig, J. and Bibeault, B. (2016), *Secrets of the JavaScript Ninja*, 2nd edn, Manning Publications, Shelter Island, NY.
+16. Fowler, M. (2018), *Refactoring: Improving the Design of Existing Code*, 2nd edn, Addison-Wesley Professional, Boston, MA.
+17. Spring Framework Documentation (2024), *Spring Boot Reference Documentation (v3.2.4)*, Pivotal Software / Broadcom. Available at: https://docs.spring.io/spring-boot/docs/3.2.4/reference/html/
+18. React Documentation (2024), *React 18: Documentation and Best Practices*, Meta Platforms, Inc. Available at: https://react.dev/
+19. Tailwind Labs (2024), *Tailwind CSS: Rapidly Build Modern Websites Without Leaving Your HTML (v3.4)*. Available at: https://tailwindcss.com/docs
 
 ---
 <div style="page-break-after: always;"></div>
 
 # APPENDICES
 
-### APPENDIX 1: WEEK-WISE WORKING PROCESS
+### APPENDIX 1: INDIVIDUAL CONTRIBUTION
 
-**Student Name:** G N RAGUPATHI &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Roll No:** 23691A3345  
-**Internship Program:** Ethnotech Work Force Development Program (EWDP) — Java Full Stack  
-**Period:** 8 Weeks &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; **Industry Guide:** Mr. Sandeep P S (Trainer, Ethnotech Academic Solutions Pvt. Ltd.)
+Table A1.1 presents the individual contribution record for the project. It identifies the student by name and roll number and describes the assigned role and scope of work. The contribution entry brings together the development activities documented across the report. This provides a consolidated account of the student's involvement without repeating the detailed implementation descriptions.
 
-| WEEK NO. | CALENDAR DATES | CORE ACTIVITIES AND TECHNICAL TASKS COMPLETED |
-| :--- | :--- | :--- |
-| **Week 1** | Days 1 – 6 | Orientation by Ethnotech trainer Mr. Sandeep P S on enterprise Java Full Stack architecture. Studied legacy campus maintenance challenges at MITS. Drafted project scope, functional requirements, and Software Requirement Specification (SRS). |
-| **Week 2** | Days 7 – 12 | Designed relational database schemas in MySQL/H2 (`users`, `departments`, `location_nodes`, `complaints`, `complaint_history`, `comments`). Normalized tables to 3NF and constructed Entity-Relationship (ER) and Data Flow Diagrams (DFDs). |
-| **Week 3** | Days 13 – 18 | Initialized Spring Boot 3.2.4 backend structure using Maven. Configured Hibernate JPA entities, repositories, and custom queries. Implemented Spring Security with stateless JWT authentication and BCrypt password encryption. |
-| **Week 4** | Days 19 – 24 | Developed RESTful APIs for user authentication, complaint submission, cascading location retrieval, and departmental triage. Conducted API testing with Postman. |
-| **Week 5** | Days 25 – 30 | Initialized React 18 Single Page Application using Vite and Tailwind CSS. Implemented `AuthContext`, Axios HTTP interceptors, protected route guards, and responsive dashboard layouts for each user role. |
-| **Week 6** | Days 31 – 36 | Developed the 5-step complaint submission wizard with cascading Location Tree Picker (Block $\rightarrow$ Floor $\rightarrow$ Room $\rightarrow$ Spot) and real-time duplicate grievance detection. Built the technician workstation interface. |
-| **Week 7** | Days 37 – 42 | Implemented the automated background SLA escalation engine using `@Scheduled` cron jobs. Engineered the interactive visual audit timeline with before-damage and after-repair image lightbox previews. |
-| **Week 8** | Days 43 – 48 | Integrated executive analytics dashboards and public community feeds. Conducted unit testing with JUnit 5/Mockito and automated frontend builds. Completed code documentation, system validation, and finalized report preparation. |
+Table A1.1: Individual contribution
+| Name | Roll number | Role | Contribution |
+| :--- | :--- | :--- | :--- |
+| **G N Ragupathi** | **23691A3345** | **Full Stack Developer (solo)** | End-to-end design, development, testing, and deployment of all modules (FR1–FR8) of the Campus Complaint Escalation System (CampusCare). |
+
+The contribution above is the solo contribution recorded in the company report. Appendix 2 gives the week-wise record of the documented work.
 
 ---
+<div style="page-break-after: always;"></div>
 
-### APPENDIX 2: PICTURE PROOFS DURING INTERNSHIP PERIOD
+### APPENDIX 2: WEEK-WISE WORK RECORD
 
-*(Note: Attach minimum 6 photographs taken during the internship training sessions at MITS campus in the designated placeholders below, formatted 2 pictures per page).*
+Table A2.1 presents the week-wise record of the project work over eight weeks. It starts with orientation and requirements, then covers the backend, database design, API implementation, frontend UI, escalation scheduler, testing, validation, deployment discussion, and documentation. Each row names the report sections that describe the work.
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 1 ]                                     |
-|                       Orientation & Architecture Workshop                            |
-|             (Ethnotech Training Session with Trainer Mr. Sandeep P S)                |
-|                                                                                      |
-========================================================================================
-
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 2 ]                                     |
-|                      Database Schema Design & JPA Modeling                           |
-|                    (Hands-on Lab Coding Session at MITS Lab)                         |
-|                                                                                      |
-========================================================================================
-
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 3 ]                                     |
-|                     Spring Security & JWT Filter Development                         |
-|                       (Backend API Implementation Session)                           |
-|                                                                                      |
-========================================================================================
-
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 4 ]                                     |
-|                   Frontend Development with React 18 & Tailwind                      |
-|                  (Building Cascading Location Picker & Dashboards)                   |
-|                                                                                      |
-========================================================================================
-
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 5 ]                                     |
-|                  Automated SLA Escalation Scheduler Testing                          |
-|                     (Verifying Cron Execution with Mock Records)                     |
-|                                                                                      |
-========================================================================================
-
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO PROOF 6 ]                                     |
-|                     Final Project Demonstration & Code Audit                         |
-|                  (Presenting Working Application to Project Guides)                  |
-|                                                                                      |
-========================================================================================
-```
+Table A2.1: Week-wise project report
+| Week | Activity summary | Report source |
+| :---: | :--- | :--- |
+| **Week 1** | Orientation and problem definition. Studied legacy campus maintenance challenges at MITS, user personas, and project scope. | Sections 1.1–1.4; 3.1–3.3 |
+| **Week 2** | Requirements engineering and full-stack system specification. Defined hardware, software, and 3NF relational database schema. | Chapters 4–5; Tables 4.1, 4.2 |
+| **Week 3** | Backend initialization and data persistence. Configured Spring Boot 3.2.4, JPA entities, and relational repository mappings. | Sections 5.1–5.2; 6.3 |
+| **Week 4** | Stateless security and REST API implementation. Built custom JWT filter, BCrypt password hashing, and role authorization. | Sections 2.1; 5.1; 6.3 |
+| **Week 5** | Frontend architecture and reactive UI setup. Initialized React 18 with Vite, Tailwind CSS, AuthContext, and responsive dashboards. | Sections 2.1; 4.2; 6.4 |
+| **Week 6** | 5-Step grievance lodging wizard and location mapping. Built cascading location picker tree, duplicate detector, and workstation. | Sections 5.2; 6.3; 6.4 |
+| **Week 7** | Autonomous SLA escalation engine and audit trails. Implemented @Scheduled cron scheduler and dual photo proof lightboxes. | Sections 6.2; 6.3; 6.4 |
+| **Week 8** | Testing, system validation, and project documentation. Executed JUnit 5 and Vite build tests, assembled report, and code audit. | Chapters 7–8; Tables 7.1, 7.2 |
 
 ---
+<div style="page-break-after: always;"></div>
 
-### APPENDIX 3: STIPEND DETAILS
+### APPENDIX 3: INTERNSHIP PHOTO EVIDENCE
 
-*(Note: Attach official bank account statements, transaction screenshots, or official stipend acknowledgement communications in this section).*
+The following photographic evidence documents the technical training, hands-on development, and project presentation sessions conducted during the internship period under the Ethnotech Work Force Development Program (EWDP) at Madanapalle Institute of Technology & Science (MITS).
 
 ```
 ========================================================================================
 |                                                                                      |
-|                                [ ATTACH HERE ]                                       |
-|                                                                                      |
-|                    BANK ACCOUNT TRANSACTION DETAILS / SLIPS                          |
-|                     OR OFFICIAL STIPEND CONFIRMATION PROOFS                          |
+|                                [ PHOTO EVIDENCE 1 ]                                  |
+|                        Orientation & Architecture Workshop                           |
+|              (Ethnotech Training Session with Trainer Mr. Sandeep P S)               |
 |                                                                                      |
 ========================================================================================
 ```
+*Photo 1: Classroom orientation and system architecture discussion.*
 
+```
+========================================================================================
+|                                                                                      |
+|                                [ PHOTO EVIDENCE 2 ]                                  |
+|                       Database Schema Design & JPA Modeling                          |
+|                     (Hands-on Lab Coding Session at MITS Lab)                        |
+|                                                                                      |
+========================================================================================
+```
+*Photo 2: Projected lesson during database schema design and JPA modeling session.*
+
+```
+========================================================================================
+|                                                                                      |
+|                                [ PHOTO EVIDENCE 3 ]                                  |
+|                      Spring Security & JWT Filter Development                        |
+|                        (Backend API Implementation Session)                          |
+|                                                                                      |
+========================================================================================
+```
+*Photo 3: Laptop-based development of Spring Security filter and JWT validation.*
+
+```
+========================================================================================
+|                                                                                      |
+|                                [ PHOTO EVIDENCE 4 ]                                  |
+|                    Frontend Development with React 18 & Tailwind                     |
+|                   (Building Cascading Location Picker & Dashboards)                  |
+|                                                                                      |
+========================================================================================
+```
+*Photo 4: Classroom training session on React components and Tailwind styling.*
+
+```
+========================================================================================
+|                                                                                      |
+|                                [ PHOTO EVIDENCE 5 ]                                  |
+|                   Automated SLA Escalation Scheduler Testing                         |
+|                      (Verifying Cron Execution with Mock Records)                    |
+|                                                                                      |
+========================================================================================
+```
+*Photo 5: Projected technical presentation on autonomous SLA scheduler verification.*
+
+```
+========================================================================================
+|                                                                                      |
+|                                [ PHOTO EVIDENCE 6 ]                                  |
+|                      Final Project Demonstration & Code Audit                        |
+|                   (Presenting Working Application to Project Guides)                 |
+|                                                                                      |
+========================================================================================
+```
+*Photo 6: Instructor-led presentation and final full-stack project demonstration.*
+
+---
+<div style="page-break-after: always;"></div>
+
+### APPENDIX 4: STIPEND EVIDENCE
+
+<br><br><br>
+<div align="center">
+  <h2>Not Applicable – Non-stipendiary role</h2>
+  <p><i>(Undertaken as an academic workforce development internship under Ethnotech Academic Solutions Pvt. Ltd. & MITS)</i></p>
+</div>
+<br><br><br>
