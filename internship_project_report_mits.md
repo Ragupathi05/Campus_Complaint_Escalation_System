@@ -156,47 +156,47 @@ Campus infrastructure maintenance in academic institutions like Madanapalle Inst
 | | **List of Abbreviations** | xi |
 | **1.** | **INTRODUCTION** | **1** |
 | | 1.1 About Industry or Organization Details | 2 |
-| | 1.2 My Personal Benefits | 3 |
-| | 1.3 Objective of the Project | 4 |
-| | 1.4 Limitations of Project | 5 |
-| **2.** | **LITERATURE REVIEW** | **6** |
+| | 1.2 My Personal Benefits | 2 |
+| | 1.3 Objective of the Project | 3 |
+| | 1.4 Limitations of Project | 4 |
+| **2.** | **LITERATURE REVIEW** | **5** |
 | | 2.1 Study of Web Application Frameworks & Automated Escalation Architectures | 6 |
-| | 2.2 Summary of Research Papers | 8 |
-| **3.** | **SYSTEM ANALYSIS** | **10** |
-| | 3.1 Introduction | 11 |
-| | 3.2 Existing System | 11 |
-| | 3.3 Disadvantages of Existing System | 12 |
-| | 3.4 Proposed System | 12 |
-| | 3.5 Advantages over Existing System | 14 |
-| **4.** | **SYSTEM SPECIFICATION** | **15** |
-| | 4.1 Hardware Requirement Specification | 16 |
-| | 4.2 Software Requirement Specification | 16 |
-| **5.** | **SYSTEM DESIGN** | **18** |
-| | 5.1 System Architecture | 19 |
-| | 5.2 Modules Flow Diagrams | 20 |
-| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.1 Data Flow Diagrams (DFD) | 20 |
-| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.2 Entity-Relationship (ER) Diagram | 22 |
-| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.3 UML Use Case Diagram | 23 |
-| **6.** | **IMPLEMENTATION AND RESULTS** | **25** |
-| | 6.1 Introduction | 26 |
-| | 6.2 Implementation of Key Functions | 26 |
-| | 6.3 Method of Implementation (CODING) | 27 |
-| | 6.4 Output Screens and Result Analysis | 31 |
-| | 6.5 Conclusion | 36 |
-| **7.** | **TESTING AND VALIDATION** | **37** |
-| | 7.1 Introduction | 38 |
-| | 7.2 Design of Test Cases and Scenarios | 38 |
-| | 7.3 Validation | 39 |
-| | 7.4 Conclusion | 39 |
-| **8.** | **CONCLUSION** | **40** |
-| | 8.1 Conclusion | 41 |
-| | 8.2 Future Scope | 41 |
-| | **REFERENCES** | **42** |
-| | **APPENDICES** | **43** |
-| | Appendix 1: Individual Contribution | 43 |
-| | Appendix 2: Week-Wise Work Record | 44 |
-| | Appendix 3: Internship Photo Evidence | 45 |
-| | Appendix 4: Stipend Evidence | 48 |
+| | 2.2 Summary of Research Papers | 7 |
+| **3.** | **SYSTEM ANALYSIS** | **9** |
+| | 3.1 Introduction | 10 |
+| | 3.2 Existing System | 10 |
+| | 3.3 Disadvantages of Existing System | 10 |
+| | 3.4 Proposed System | 11 |
+| | 3.5 Advantages over Existing System | 12 |
+| **4.** | **SYSTEM SPECIFICATION** | **13** |
+| | 4.1 Hardware Requirement Specification | 14 |
+| | 4.2 Software Requirement Specification | 14 |
+| **5.** | **SYSTEM DESIGN** | **16** |
+| | 5.1 System Architecture | 17 |
+| | 5.2 Modules Flow Diagrams | 18 |
+| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.1 Data Flow Diagrams (DFD) | 18 |
+| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.2 Entity-Relationship (ER) Diagram | 20 |
+| | &nbsp;&nbsp;&nbsp;&nbsp;5.2.3 UML Use Case Diagram | 21 |
+| **6.** | **IMPLEMENTATION AND RESULTS** | **23** |
+| | 6.1 Introduction | 24 |
+| | 6.2 Implementation of Key Functions | 24 |
+| | 6.3 Method of Implementation (CODING) | 24 |
+| | 6.4 Output Screens and Result Analysis | 28 |
+| | 6.5 Conclusion | 33 |
+| **7.** | **TESTING AND VALIDATION** | **34** |
+| | 7.1 Introduction | 35 |
+| | 7.2 Design of Test Cases and Scenarios | 35 |
+| | 7.3 Validation | 36 |
+| | 7.4 Conclusion | 36 |
+| **8.** | **CONCLUSION** | **37** |
+| | 8.1 Conclusion | 38 |
+| | 8.2 Future Scope | 38 |
+| | **APPENDICES** | **39** |
+| | Appendix 1: Individual Contribution | 39 |
+| | Appendix 2: Week-Wise Work Record | 40 |
+| | Appendix 3: Internship Photo Evidence | 41 |
+| | Appendix 4: Stipend Evidence | 43 |
+| | **REFERENCES** | **44** |
 
 ---
 <div style="page-break-after: always;"></div>
@@ -206,16 +206,16 @@ Campus infrastructure maintenance in academic institutions like Madanapalle Inst
 | TABLE NO. | TITLE | PAGE NO. |
 | :---: | :--- | :---: |
 | Table 2.1 | Summary of Literature Review on Campus Grievance & SLA Escalation Systems | 8 |
-| Table 3.1 | Comparative Analysis: Existing Manual vs. Proposed CampusCare System | 14 |
-| Table 4.1 | Hardware Requirement Specifications (Development & Server) | 16 |
-| Table 4.2 | Software Stack and Dependency Frameworks | 17 |
-| Table 5.1 | Role-Based Access Control (RBAC) Permission Matrix | 19 |
-| Table 5.2 | Database Schema Data Dictionary: Core Entities | 22 |
-| Table 6.1 | Standard Service Level Agreement (SLA) Resolution Benchmarks | 27 |
-| Table 7.1 | Comprehensive Test Case Suite & Execution Outcomes | 38 |
-| Table 7.2 | Verification and System Validation Metrics | 39 |
-| Table A1.1 | Individual contribution | 43 |
-| Table A2.1 | Week-wise project report | 44 |
+| Table 3.1 | Comparative Analysis: Existing Manual vs. Proposed CampusCare System | 12 |
+| Table 4.1 | Hardware Requirement Specifications (Development & Server) | 14 |
+| Table 4.2 | Software Stack and Dependency Frameworks | 15 |
+| Table 5.1 | Role-Based Access Control (RBAC) Permission Matrix | 18 |
+| Table 5.2 | Database Schema Data Dictionary: Core Entities | 21 |
+| Table 6.1 | Standard Service Level Agreement (SLA) Resolution Benchmarks | 24 |
+| Table 7.1 | Comprehensive Test Case Suite & Execution Outcomes | 35 |
+| Table 7.2 | Verification and System Validation Metrics | 36 |
+| Table A1.1 | Individual contribution | 39 |
+| Table A2.1 | Week-wise project report | 40 |
 
 ---
 <div style="page-break-after: always;"></div>
@@ -224,20 +224,25 @@ Campus infrastructure maintenance in academic institutions like Madanapalle Inst
 
 | FIGURE NO. | TITLE | PAGE NO. |
 | :---: | :--- | :---: |
-| Figure 3.1 | CampusCare End-to-End Operational Workflow Diagram | 13 |
-| Figure 5.1 | 3-Tier Enterprise Client-Server System Architecture | 19 |
-| Figure 5.2 | Data Flow Diagram (DFD) Level 0: Context Level Diagram | 21 |
-| Figure 5.3 | Data Flow Diagram (DFD) Level 1: Core Functional Subsystem | 21 |
-| Figure 5.4 | Entity-Relationship (ER) Schema Diagram | 22 |
-| Figure 5.5 | UML Use Case Diagram: Role-Based Actor Interactions | 24 |
-| Figure 6.1 | CampusCare Secure Role-Based Authentication Gateway | 31 |
-| Figure 6.2 | Student Facility Overview Dashboard & Health Indicators | 32 |
-| Figure 6.3 | Campus Community Feed & Collaborative Upvote Hub | 32 |
-| Figure 6.4 | 5-Step Complaint Registration Wizard with Hierarchical Location Picker | 33 |
-| Figure 6.5 | Live 8-Stage Repair Journey & Before/After Proof Audit Lightbox | 34 |
-| Figure 6.6 | Service Supervisor Smart AI Dispatcher & Technician Allocation Engine | 34 |
-| Figure 6.7 | Technician Interactive Task Workstation & Execution Engine | 35 |
-| Figure 6.8 | Executive Campus Health Analytics & Department Compliance Leaderboard | 36 |
+| Figure 3.1 | CampusCare End-to-End Operational Workflow Diagram | 11 |
+| Figure 5.1 | 3-Tier Enterprise Client-Server System Architecture | 17 |
+| Figure 5.2 | Data Flow Diagram (DFD) Level 0: Context Level Diagram | 19 |
+| Figure 5.3 | Data Flow Diagram (DFD) Level 1: Core Functional Subsystem | 19 |
+| Figure 5.4 | Entity-Relationship (ER) Schema Diagram | 20 |
+| Figure 5.5 | UML Use Case Diagram: Role-Based Actor Interactions | 22 |
+| Figure 6.1 | CampusCare Secure Role-Based Authentication Gateway | 28 |
+| Figure 6.2 | Student Facility Overview Dashboard & Health Indicators | 29 |
+| Figure 6.3 | Campus Community Feed & Collaborative Upvote Hub | 29 |
+| Figure 6.4 | 5-Step Complaint Registration Wizard with Hierarchical Location Picker | 30 |
+| Figure 6.5 | Live 8-Stage Repair Journey & Before/After Proof Audit Lightbox | 31 |
+| Figure 6.6 | Service Supervisor Smart AI Dispatcher & Technician Allocation Engine | 31 |
+| Figure 6.7 | Technician Interactive Task Workstation & Execution Engine | 32 |
+| Figure 6.8 | Executive Campus Health Analytics & Department Compliance Leaderboard | 33 |
+| Photo 1 | Hands-on full-stack development and coding session in the computer laboratory | 41 |
+| Photo 2 | Projected lesson and live system demonstration during classroom session | 41 |
+| Photo 3 | Instructor-led technical lecture on whiteboard and architecture discussion | 42 |
+| Photo 4 | Project development team and internship peer cohort at MITS campus | 42 |
+| Photo 5 | Final internship completion and batch group photograph with faculty and trainers | 42 |
 
 ---
 <div style="page-break-after: always;"></div>
