@@ -1190,73 +1190,25 @@ Table A2.1: Week-wise project report
 
 ### APPENDIX 3: INTERNSHIP PHOTO EVIDENCE
 
-The following photographic evidence documents the technical training, hands-on development, and project presentation sessions conducted during the internship period under the Ethnotech Work Force Development Program (EWDP) at Madanapalle Institute of Technology & Science (MITS).
+The following photographic evidence documents the technical training, hands-on lab development, classroom architectural discussions, and completion ceremonies conducted during the internship period under the Ethnotech Work Force Development Program (EWDP) at Madanapalle Institute of Technology & Science (MITS).
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 1 ]                                  |
-|                        Orientation & Architecture Workshop                           |
-|              (Ethnotech Training Session with Trainer Mr. Sandeep P S)               |
-|                                                                                      |
-========================================================================================
-```
-*Photo 1: Classroom orientation and system architecture discussion.*
+![Classroom Training, Hands-on Lab and Instructor Presentation](./figures/appendix_classroom_lab_photos.jpg)
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 2 ]                                  |
-|                       Database Schema Design & JPA Modeling                          |
-|                     (Hands-on Lab Coding Session at MITS Lab)                        |
-|                                                                                      |
-========================================================================================
-```
-*Photo 2: Projected lesson during database schema design and JPA modeling session.*
+*Photo 1: Hands-on full-stack development and coding session in the computer laboratory.*  
+*Photo 2: Projected lesson and live system demonstration during classroom session.*  
+*Photo 3: Instructor-led technical lecture on whiteboard and architecture discussion.*
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 3 ]                                  |
-|                      Spring Security & JWT Filter Development                        |
-|                        (Backend API Implementation Session)                          |
-|                                                                                      |
-========================================================================================
-```
-*Photo 3: Laptop-based development of Spring Security filter and JWT validation.*
+<br>
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 4 ]                                  |
-|                    Frontend Development with React 18 & Tailwind                     |
-|                   (Building Cascading Location Picker & Dashboards)                  |
-|                                                                                      |
-========================================================================================
-```
-*Photo 4: Classroom training session on React components and Tailwind styling.*
+---
+<div style="page-break-after: always;"></div>
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 5 ]                                  |
-|                   Automated SLA Escalation Scheduler Testing                         |
-|                      (Verifying Cron Execution with Mock Records)                    |
-|                                                                                      |
-========================================================================================
-```
-*Photo 5: Projected technical presentation on autonomous SLA scheduler verification.*
+![Peer Cohort and Batch Valedictory Group Photographs](./figures/appendix_batch_group_photos.jpg)
 
-```
-========================================================================================
-|                                                                                      |
-|                                [ PHOTO EVIDENCE 6 ]                                  |
-|                      Final Project Demonstration & Code Audit                        |
-|                   (Presenting Working Application to Project Guides)                 |
-|                                                                                      |
-========================================================================================
-```
-*Photo 6: Instructor-led presentation and final full-stack project demonstration.*
+*Photo 4: Project development team and internship peer cohort at MITS campus.*  
+*Photo 5: Final internship completion and batch group photograph with faculty and trainers.*
+
+<br>
 
 ---
 <div style="page-break-after: always;"></div>
