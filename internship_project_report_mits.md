@@ -138,6 +138,9 @@ I certify that the above statement made by the student is correct to the best of
 
 Campus infrastructure maintenance in academic institutions like Madanapalle Institute of Technology & Science (MITS) has long relied on manual paper registers, resulting in zero real-time tracking, unassigned complaints, ambiguous location records, and unenforced resolution deadlines. To overcome these limitations, this project develops the **Campus Complaint Escalation System (CampusCare)**, an enterprise full-stack web application engineered using Java 21, Spring Boot 3.2.4, Spring Security (JWT), and React 18 with Tailwind CSS. The platform implements Role-Based Access Control across six user personas: Students, Faculty, Staff Resolvers, Service Supervisors, Administrators, and Higher Officials. Complainants log grievances through a 5-step wizard featuring a cascading location tree (Block $\rightarrow$ Floor $\rightarrow$ Room $\rightarrow$ Spot) and real-time duplicate detection. Technicians manage jobs through an active workstation, updating progress stages while uploading mandatory before-damage and after-repair photo proofs. To ensure strict accountability, an autonomous background scheduler (`@Scheduled`) checks active tickets every 15 minutes, auto-escalating SLA-breached complaints to Higher Officials. Featuring an immutable audit timeline with image lightbox previews and executive analytics, CampusCare establishes a paperless, transparent, and SLA-governed campus maintenance ecosystem.
 
+**Keywords:** Campus Complaint Escalation System, Service Level Agreement (SLA), Automated Escalation Engine, Role-Based Access Control (RBAC), JSON Web Tokens (JWT),  
+Spring Boot 3.2.4, React 18 SPA, Cascading Location Tree, Dual-Stage Photographic Verification, Immutable Audit Trail, Campus Facility Governance.
+
 ---
 <div style="page-break-after: always;"></div>
 
