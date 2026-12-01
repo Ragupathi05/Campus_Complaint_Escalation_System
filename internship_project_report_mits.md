@@ -1135,25 +1135,21 @@ While CampusCare delivers an exhaustive facility management suite, planned futur
 
 # REFERENCES
 
-1. S. Sharma, P. K. Verma, and R. K. Dwivedi (2024), 'Design and Implementation of Automated Student Grievance Redressal System using Role-Based Access Control', *IEEE Access*, Vol. 12, pp. 45120–45132.
-2. R. Patel and M. K. Gupta (2024), 'Automated Service Level Agreement (SLA) Monitoring and Dynamic Escalation in Institutional Facilities Management', *Journal of Ambient Intelligence and Humanized Computing*, Springer Nature, Vol. 15, pp. 3105–3118.
-3. K. V. Rajesh, S. M. Rao, and T. Anjaneyulu (2023), 'Web-Based Campus Maintenance and Asset Tracking System with Hierarchical Spatial Location Mapping', *Computers & Industrial Engineering*, Elsevier, Vol. 182, 109384.
-4. A. A. Al-Rubaie and H. K. Farhan (2024), 'Enterprise Facility Complaint Management Architecture using Spring Boot Microservices and React SPA', *Proceedings of the ACM International Conference on Software Engineering & Knowledge*, ACM, pp. 112–119.
-5. P. M. Sundaram, N. K. Karthik, and G. Jayachandran (2025), 'Autonomous SLA Violation Prevention and Workload-Aware Technician Allocation in Smart Educational Campuses', *Applied Sciences*, MDPI, Vol. 15, No. 3, 1420.
-6. L. Chen, H. Zhang, and Y. Wang (2024), 'Crowdsourced Campus Incident Reporting and Community Verification Hub with Image-Based Audit Trails', *IEEE Transactions on Computational Social Systems*, IEEE, Vol. 11, No. 2, pp. 1845–1856.
-7. M. A. Rahman, F. T. Johra, and K. S. Hasan (2023), 'Stateless Token-Based Authentication in Modern University Web Portals: A Performance and Security Benchmark', *International Journal of Advanced Computer Science and Applications (IJACSA)*, Vol. 14, No. 8, pp. 410–418.
-8. T. H. Nguyen and D. V. Tran (2025), 'Dual-Stage Visual Verification Framework for Public Infrastructure Repair and Quality Auditing', *Scientific Reports*, Springer Nature, Vol. 15, 6214.
-9. Fielding, R. T. (2000), *Architectural Styles and the Design of Network-based Software Architectures*, Doctoral Dissertation, University of California, Irvine.
-10. Gamma, E., Helm, R., Johnson, R. and Vlissides, J. (1994), *Design Patterns: Elements of Reusable Object-Oriented Software*, Addison-Wesley, Boston, MA.
-11. Keith, M. and Schincariol, M. (2013), *Pro JPA 2: Mastering the Java Persistence API*, 2nd edn, Apress, New York.
-12. Walls, C. (2022), *Spring in Action*, 6th edn, Manning Publications, Shelter Island, NY.
-13. Banks, A. and Porcello, E. (2020), *Learning React: Modern Patterns for Developing React Applications*, 2nd edn, O'Reilly Media, Sebastopol, CA.
-14. Martin, R. C. (2017), *Clean Architecture: A Craftsman's Guide to Software Structure and Design*, Prentice Hall, Boston, MA.
-15. Resig, J. and Bibeault, B. (2016), *Secrets of the JavaScript Ninja*, 2nd edn, Manning Publications, Shelter Island, NY.
-16. Fowler, M. (2018), *Refactoring: Improving the Design of Existing Code*, 2nd edn, Addison-Wesley Professional, Boston, MA.
-17. Spring Framework Documentation (2024), *Spring Boot Reference Documentation (v3.2.4)*, Pivotal Software / Broadcom. Available at: https://docs.spring.io/spring-boot/docs/3.2.4/reference/html/
-18. React Documentation (2024), *React 18: Documentation and Best Practices*, Meta Platforms, Inc. Available at: https://react.dev/
-19. Tailwind Labs (2024), *Tailwind CSS: Rapidly Build Modern Websites Without Leaving Your HTML (v3.4)*. Available at: https://tailwindcss.com/docs
+1. S. Abirami et.al., “Resolvio: A Voice-Enabled Complaint Management System”, IEEE, 7–8 November, 2025. ISBN:979-8-3315-5662-4
+2. Bindu S. et.al., “ClinicCare Manager: An Efficient Electronic Health Record (EHR) and Healthcare Management System Using Spring Boot and React”, IEEE, 17–18 December, 2024. ISBN:979-8-3315-1809-7
+3. Dimitrios Sarafis and Konstantinos Karamitsios, “A Technological Survey on Citizen Complaint Management Systems and Future Advances”, IEEE, 21–23 May, 2024. ISBN:979-8-3503-4342-7
+4. Shah MD Tanjim Rahat et.al., “SafetyNet: A Decentralized Police Complaint Management System For Bangladesh Using Blockchain Technology”, IEEE, 8 March, 2024. ISBN:979-8-3503-5028-9
+5. Faris Abdulrahman Alenezy and Muhammad Akhlaq, “Fix-It: Design and Implementation of a Public Complaint Management System”, IEEE, 16–17 June, 2023. ISBN:979-8-3503-2094-7
+6. S. Balakrishnan et.al., “Online Complaint Management System using Image Recognition”, IEEE, 1–3 June, 2023. ISBN:979-8-3503-9663-8
+7. Sakthi Kuhan and L. K. Joshila Grace, “Design and Implementation of Students Grievance and Database”, IEEE, 4–6 May, 2023. ISBN:978-1-6654-5630-2
+8. Mihra Yıldız et.al., “IT Support Ticket Completion Time Prediction”, IEEE, 14–16 September, 2022. ISBN:978-1-6654-7010-0
+9. Akanksha and Akshay Chaturvedi, “Comparison of Different Authentication Techniques and Steps to Implement Robust JWT Authentication”, IEEE, 22–24 June, 2022. ISBN:978-1-6654-9634-6
+10. Sanay Shah et.al., “Smart Student Grievance Redressal System with Foul Language Detection”, IEEE, 25–26 March, 2022. ISBN:978-1-6654-0816-5
+11. Shyam P. Joy et.al., “Smart Grievance Redressal System”, IEEE, 29–30 October, 2021. ISBN:978-1-6654-2503-2
+12. K. Aravindhan et.al., “Web Portal for Effective Student Grievance Support System”, IEEE, 6–7 March, 2020. ISBN:978-1-7281-5196-0
+13. Cadelina Cassandra et.al., “Online Helpdesk Support System for Handling Complaints and Service”, IEEE, 19–20 August, 2019. ISBN:978-1-7281-3333-1
+14. Pattamaporn Kormpho et.al., “Smart Complaint Management System”, IEEE, 11–13 July, 2018. ISBN:978-1-5386-7805-3
+15. S. P. Paramesh et.al., “Classifying the Unstructured IT Service Desk Tickets Using Ensemble of Classifiers”, IEEE, 20–22 December, 2018. ISBN:978-1-5386-6078-2
 
 ---
 <div style="page-break-after: always;"></div>
